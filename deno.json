@@ -9,8 +9,8 @@
     "react": "npm:react@^18.3.1",
     "react-dom": "npm:react-dom@^18.3.1",
     "react-dom/client": "npm:react-dom@^18.3.1/client",
-    "vite": "npm:vite@^5.4.10",
-    "@vitejs/plugin-react": "npm:@vitejs/plugin-react@^4.3.3",
+    "vite": "npm:vite@^6.4.6",
+    "@vitejs/plugin-react": "npm:@vitejs/plugin-react@^5.2.0",
     "@std/http/file-server": "jsr:@std/http@^1.0.10/file-server"
   },
   "compilerOptions": {
